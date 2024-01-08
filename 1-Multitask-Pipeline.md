@@ -10,10 +10,10 @@ Software architecture of a typical pipeline consists of the above structure. 1. 
 
 # Whats next?
 
--   [Training](./Training.md)
--   [Modules](./Modules.md)
--   [Configuration Files](./Configuration-Files.md)
--   [Unit Testing](./Unit-Testing.md)
+-   [Training](./2-Training.md)
+-   [Modules](./3-Modules.md)
+-   [Configuration Files](./4-Configuration-Files.md)
+-   [Unit Testing](./5-Unit-Testing.md)
 
 # Acknowledgements
 
