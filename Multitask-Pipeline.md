@@ -2,7 +2,7 @@ This repository contains the source codes of the Multitask Pipeline, which is a 
 
 # Overview
 
-![SSL-Pipeline](https://github.com/Avishka-Perera/multitask-pipeline/assets/74392492/42f240db-6cbd-4fa1-8ded-7043cf735632)
+    ![SSL-Pipeline](https://github.com/Avishka-Perera/multitask-pipeline/assets/74392492/42f240db-6cbd-4fa1-8ded-7043cf735632)
     SSL Pipeline. Depicts the general data-flow in through the pipeline.
 
 Software architecture of a typical pipeline consists of the above structure.
@@ -11,9 +11,9 @@ Software architecture of a typical pipeline consists of the above structure.
     3. These logits are then used to calculate multiple losses.
 
 # Whats next?
-    - Training Pipeline
-    - Modules
-    - Configuration files
+- Training Pipeline
+- Modules
+- Configuration files
 
 # Acknowledgements
 
