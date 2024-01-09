@@ -64,11 +64,11 @@ Same as in [Independent Learners](#independent-learners)
 
 ### `__init__()` method
 
--   Upon intialization, each loss receives a `device` argument specifying on which device it should do operations.
+-   Upon intialization, each loss receives a `device` argument specifying on which device it should do operations; and a `weight` argument specifying the overall weight that should be assigned to it.
 -   This method may additionally accept any number of JSON/YAML serializable parameters.
 
 ```python
-__init__(self, device: int, *args, **kwargs) -> None
+__init__(self, device: int, weight: float, *args, **kwargs) -> None
 ```
 
 ### `__call__()` method

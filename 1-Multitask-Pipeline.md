@@ -14,8 +14,8 @@ Software architecture of a typical pipeline consists of the above structure. 1. 
 
 -   [Training](./2-Training.md)
 -   [Modules](./3-Modules.md)
--   [Configuration Files](./4-Configuration-Files.md)
--   [Unit Testing](./5-Unit-Testing.md)
+-   [Unit Testing](./4-Unit-Testing.md)
+-   [Configuration Files](./5-Configuration-Files.md)
 -   [Other](./6-Other.md)
 
 ## Acknowledgements
