@@ -27,13 +27,13 @@ The learner is a `torch.nn.Module` object adhereing to the guidelines of [Learne
 
 #### Datasource
 
-The datasource can be a single Dataset module (a PyTorch Dataset object adhereing to the guidelines of [Dataset modules](./3-Modules.md#datasets)), or a set of Dataset modules.
+The datasource can be a single Dataset module (a PyTorch Dataset object adhereing to the guidelines of [Dataset modules](./3-Modules.md#datasets)), or a set of Dataset modules. These datasets must return a Python Dictionary object upon indexing.
 
-If it is a single Dataset module, it may return any type of object upon indexing. In such a case, the datasource will return the usual batch.
+If it is a single Dataset module, the datasource will return the usual batch.
 
 ![Datasource](assets/Datasource.png)
 
-If it is a set of Dataset modules, each module will be returning a Python Dictionary object upon indexing. In this case, the datasource will return the batches combined to a single Dictionary.
+If it is a set of Dataset modules, the datasource will return the batches combined to a single Dictionary. Such a scenario is known as a **Parallel Dataset Scenario**.
 
 #### Loss Function
 
