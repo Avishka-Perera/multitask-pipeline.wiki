@@ -113,21 +113,20 @@ __init__(self, *args, **kwargs) -> None
 set_out_path(self, out_path: str) -> None
 ```
 
-### `register()` method
+### `process_batch()` method
 
--   This method must save the results of inferencing of a single batch in its state.
+-   This method must return the results of inferencing of a single batch.
 -   This method will recieve the `batch` from the [datasource](./2-Training.md#datasource) and `out` from the [learner](#learners)
--   This method should not return anything.
 
 ```python
-register(self, batch: Dict[str, Tensor], out: Dict[str, Tensor]) -> None
+process_batch(self, batch: Dict[str, Tensor], out: Dict[str, Tensor]) -> Any
 ```
 
 ### `output()` method
 
 -   This method must output the results to the disk and return the final report as a string.
--   This method will used the results saved in its state for this.
+-   This method will recieve a list of the results of each batch that was returned by `process_batch()`
 
 ```python
-output(self) -> str
+output(self, results: List[Any]) -> str
 ```
